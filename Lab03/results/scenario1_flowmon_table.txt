@@ -1,0 +1,17 @@
+
+════════════════════════════════════════════════════════════════════════════════════════════
+ Flow                       Sent     Recv  Dropped   Lost   Success      Delay
+════════════════════════════════════════════════════════════════════════════════════════════
+ 1 UDP 10.1.2.1:49153→1      549      513       36     36    93.44%    76.24 ms
+ 2 TCP 10.1.1.1:49153→1      364      322       35     35    88.46%   129.00 ms
+ 3 TCP 10.1.3.2:21→10.1      240      238        0      0    99.17%    30.58 ms
+════════════════════════════════════════════════════════════════════════════════════════════
+
+Mapping to lab table columns (bảng trong đề bài):
+  Số gói tin gởi đi       = Sent
+  Số gói tin nhận được    = Recv
+  Số gói tin bị rơi       = Dropped   (queue-drop events)
+  Số gói tin bị mất       = Lost      (FlowMonitor lostPackets)
+  Tỉ lệ truyền thành công = Success
+  Độ trễ trung bình       = Delay
+Throughput plot saved: scenario1-throughput.png
